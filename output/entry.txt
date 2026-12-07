@@ -1,0 +1,4 @@
+Name: Last Shift at the Lighthouse
+Hook: You are the lighthouse keeper on the night the sea starts sending back the ships you lost.
+Core loop: In the first 30 seconds, spin the lamp, catch a ship's signal in the beam, and steer it past the rocks before the fog eats it.
+Why replay: Each night the sea reshuffles its wrecks, weather, and ghost ships, and every ship you save returns later with a new signal, so no two shifts share a route, a rescue, or a haunting.
